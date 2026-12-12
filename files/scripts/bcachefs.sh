@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-VERSION=v1.39.7
+VERSION=v1.40.0
 echo "Installing dependencies"
 dnf install -y \
     git \
