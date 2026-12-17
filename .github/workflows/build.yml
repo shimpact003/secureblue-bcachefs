@@ -14,6 +14,8 @@ concurrency:
   # only run one build at a time
   group: ${{ github.workflow }}-${{ github.ref || github.run_id }}
   cancel-in-progress: true
+env:
+  CARGO_BUILD_JOBS: 2  # verhindert OOM bei LLVM-Builds   
 jobs:
   bluebuild:
     name: Build Custom Image
